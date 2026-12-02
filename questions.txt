@@ -1,0 +1,29 @@
+Arrays
+1. Find the largest element.
+2. Find the second largest element.
+3. Reverse an array.
+4. Check if an array is sorted.
+5. Remove duplicates from a sorted array.
+6. Move zeros to the end.
+7. Left rotate an array by K positions.
+8. Find missing number.
+9. Find duplicate elements.
+10. Two Sum.
+11. Maximum subarray sum (Kadane's algorithm).
+12. Best time to buy and sell stock.
+
+
+
+Strings
+1. Reverse a string.
+2. Check palindrome.
+3. Count vowels and consonants.
+4. Find character frequency.
+5. Remove duplicate characters.
+6. Find first non-repeating character.
+7. Check anagrams.
+8. Reverse each word.
+9. Find the longest common prefix.
+10. Longest substring without repeating characters.
+11. Check if two strings are rotations.
+12. Find the most frequent character.
